@@ -5,5 +5,47 @@
       <link>https://www.bimover.ch/updates/locus/appcast.xml</link>
       <description>Update feed for the Locus Archicad add-on (macOS + Windows)</description>
       <language>de</language>
+      <item>
+         <title>Locus 1.60.0 (macOS, Archicad 28)</title>
+         <pubDate>Sun, 25 Oct 2026 14:31:10 -0000</pubDate>
+         <enclosure url="https://github.com/bimover/Locus/releases/download/v1.60.0/Locus-1.60.0-mac-AC28.zip"
+                    sparkle:version="1.60.0" sparkle:os="macos" locus:acVersion="28"
+                    length="6116446" type="application/octet-stream"/>
+      </item>
+      <item>
+         <title>Locus 1.60.0 (macOS, Archicad 29)</title>
+         <pubDate>Sun, 25 Oct 2026 14:31:10 -0000</pubDate>
+         <enclosure url="https://github.com/bimover/Locus/releases/download/v1.60.0/Locus-1.60.0-mac-AC29.zip"
+                    sparkle:version="1.60.0" sparkle:os="macos" locus:acVersion="29"
+                    length="6116446" type="application/octet-stream"/>
+      </item>
+      <item>
+         <title>Locus 1.60.0 (macOS, Archicad 30)</title>
+         <pubDate>Sun, 25 Oct 2026 14:31:10 -0000</pubDate>
+         <enclosure url="https://github.com/bimover/Locus/releases/download/v1.60.0/Locus-1.60.0-mac-AC30.zip"
+                    sparkle:version="1.60.0" sparkle:os="macos" locus:acVersion="30"
+                    length="6116446" type="application/octet-stream"/>
+      </item>
+      <item>
+         <title>Locus 1.60.0 (Windows x64, Archicad 28)</title>
+         <pubDate>Sun, 25 Oct 2026 14:31:10 -0000</pubDate>
+         <enclosure url="https://github.com/bimover/Locus/releases/download/v1.60.0/Locus-1.60.0-win-AC28.zip"
+                    sparkle:version="1.60.0" sparkle:os="windows" locus:acVersion="28"
+                    length="6700762" type="application/octet-stream"/>
+      </item>
+      <item>
+         <title>Locus 1.60.0 (Windows x64, Archicad 29)</title>
+         <pubDate>Sun, 25 Oct 2026 14:31:10 -0000</pubDate>
+         <enclosure url="https://github.com/bimover/Locus/releases/download/v1.60.0/Locus-1.60.0-win-AC29.zip"
+                    sparkle:version="1.60.0" sparkle:os="windows" locus:acVersion="29"
+                    length="6700762" type="application/octet-stream"/>
+      </item>
+      <item>
+         <title>Locus 1.60.0 (Windows x64, Archicad 30)</title>
+         <pubDate>Sun, 25 Oct 2026 14:31:10 -0000</pubDate>
+         <enclosure url="https://github.com/bimover/Locus/releases/download/v1.60.0/Locus-1.60.0-win-AC30.zip"
+                    sparkle:version="1.60.0" sparkle:os="windows" locus:acVersion="30"
+                    length="6700762" type="application/octet-stream"/>
+      </item>
    </channel>
 </rss>
